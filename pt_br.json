@@ -1,0 +1,5 @@
+{
+  "block.uncrafting_table_lite.uncrafting_table": "Mesa de Desmontagem",
+  "container.uncrafting_table_lite.uncrafting": "Mesa de Desmontagem",
+  "message.uncrafting_table_lite.not_enough_xp": "Níveis de experiência insuficientes (precisa de %s)"
+}

@@ -1,0 +1,5 @@
+{
+  "block.uncrafting_table_lite.uncrafting_table": "Uncrafting Table",
+  "container.uncrafting_table_lite.uncrafting": "Uncrafting Table",
+  "message.uncrafting_table_lite.not_enough_xp": "Not enough experience levels (need %s)"
+}

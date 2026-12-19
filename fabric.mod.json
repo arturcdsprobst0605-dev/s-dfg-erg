@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "uncrafting_table_lite",
+  "version": "${version}",
+  "name": "Uncrafting Table Lite",
+  "description": "Mesa que desfaz receitas de criação e devolve os materiais. Só depende de Fabric API.",
+  "authors": ["Escrito com Claude; ideia e texturas do Simple Uncrafting Table (Pitan, MIT)"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.uncraftinglite.UncraftingTableMod"],
+    "client": ["dev.uncraftinglite.client.UncraftingTableClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

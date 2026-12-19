@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["###", "#X#", "###"],
+  "key": { "X": "minecraft:crafting_table", "#": "minecraft:diamond" },
+  "result": { "id": "uncrafting_table_lite:uncrafting_table", "count": 1 }
+}
